@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Login API geliştir",
+    "description": "Kullanıcı giriş endpoint'i için backend tarafı yazılacak",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "project": "TaskFlow",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Veritabanı şemasını tasarla",
+    "description": "Görev ve kullanıcı tabloları için veri modeli hazırlanacak",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "ayse",
+    "project": "TaskFlow",
+    "dueDate": "2026-12-05",
+    "createdAt": "2026-12-01T09:15:00.000Z",
+    "updatedAt": "2026-12-04T16:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Frontend ile backend entegrasyonu",
+    "description": "Görev listesi ekranı backend API'ye bağlanacak",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "ali",
+    "project": "TaskFlow",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-03T11:00:00.000Z",
+    "updatedAt": "2026-12-03T11:00:00.000Z"
+  }
+]
