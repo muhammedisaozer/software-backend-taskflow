@@ -1,15 +1,11 @@
 # Postman Test Ekran Görüntüleri
 
-Bu klasöre Postman testlerinin ekran görüntülerini aşağıdaki isimlerle ekleyin:
-
-| Dosya | Test |
-|-------|------|
-| `01-gorev-ekleme.png`     | POST /tasks → 201 Created |
-| `02-gorev-listeleme.png`  | GET /tasks → 200 OK |
-| `03-gorev-detay.png`      | GET /tasks/1 → 200 OK |
-| `04-gorev-guncelleme.png` | PUT /tasks/1 → 200 OK |
-| `05-gorev-silme.png`      | DELETE /tasks/1 → 200 OK |
-| `06-hatali-veri.png`      | POST /tasks (eksik veri) → 400 Bad Request *(ekstra)* |
-| `07-rapor-ozet.png`       | GET /reports/summary → 200 OK *(ekstra)* |
-
-Her ekran görüntüsünde istek adresi, method, gövde (body) ve yanıt ile durum kodu görünmelidir.
+| Dosya | İstek | Sonuç |
+|-------|-------|-------|
+| [01-gorev-ekleme.png](01-gorev-ekleme.png) | POST /tasks | 201 Created |
+| [02-gorev-listeleme.png](02-gorev-listeleme.png) | GET /tasks | 200 OK |
+| [03-gorev-detay.png](03-gorev-detay.png) | GET /tasks/:id | 200 OK |
+| [04-gorev-guncelleme.png](04-gorev-guncelleme.png) | PUT /tasks/:id | 200 OK |
+| [04b-gorev-guncelleme-patch.png](04b-gorev-guncelleme-patch.png) | PATCH /tasks/:id | 200 OK |
+| [05-gorev-silme.png](05-gorev-silme.png) | DELETE /tasks/:id | 200 OK |
+| [06-silinen-gorev-404.png](06-silinen-gorev-404.png) | GET /tasks/:id (silinmiş görev) | 404 Not Found |

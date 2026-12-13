@@ -123,4 +123,25 @@ Her istek konsola ve `logs/requests.log` dosyasına şu formatta yazılır:
 2. Sunucunun çalıştığından emin olun (`npm start`).
 3. Koleksiyondaki istekleri sırayla çalıştırın.
 
-Test ekran görüntüleri: [docs/screenshots](docs/screenshots)
+## Test Ekran Görüntüleri
+
+### Görev Ekleme — `POST /tasks` (201)
+![Görev Ekleme](docs/screenshots/01-gorev-ekleme.png)
+
+### Görev Listeleme — `GET /tasks` (200)
+![Görev Listeleme](docs/screenshots/02-gorev-listeleme.png)
+
+### Görev Detayı — `GET /tasks/:id` (200)
+![Görev Detayı](docs/screenshots/03-gorev-detay.png)
+
+### Görev Güncelleme — `PUT /tasks/:id` (200)
+![Görev Güncelleme](docs/screenshots/04-gorev-guncelleme.png)
+
+### Görev Kısmi Güncelleme — `PATCH /tasks/:id` (200)
+![Görev Güncelleme PATCH](docs/screenshots/04b-gorev-guncelleme-patch.png)
+
+### Görev Silme — `DELETE /tasks/:id` (200)
+![Görev Silme](docs/screenshots/05-gorev-silme.png)
+
+### Silinen Görev — `GET /tasks/:id` (404)
+![Silinen Görev 404](docs/screenshots/06-silinen-gorev-404.png)
