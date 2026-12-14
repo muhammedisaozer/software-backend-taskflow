@@ -16,8 +16,8 @@ Tüm istekler bir **logger middleware** ile kayıt altına alınır.
 ### 1. Projeyi indirin
 
 ```bash
-git clone https://github.com/muhammedisaozer/software-backend-taskflow.git
-cd software-backend-taskflow
+git clone https://github.com/muhammedisaozer/software-persona-backend-gelistirme.git
+cd software-persona-backend-gelistirme
 ```
 
 ### 2. Bağımlılıkları kurun
@@ -44,7 +44,7 @@ Farklı bir port için: `PORT=4000 npm start`
 ## Klasör Yapısı
 
 ```
-software-backend-taskflow/
+software-persona-backend-gelistirme/
 ├── src/
 │   ├── server.js                 # Sunucuyu başlatır
 │   ├── app.js                    # Express uygulaması, middleware ve route bağlantıları
