@@ -66,6 +66,8 @@ software-backend-taskflow/
 ├── docs/
 │   ├── PROJE_TANITIM.md          # Proje tanıtım dokümanı
 │   ├── API.md                    # Endpoint dokümantasyonu
+│   ├── TEST_SENARYOLARI.md       # Yazılı test senaryoları
+│   ├── KULLANIM_KILAVUZU.md      # API kullanım kılavuzu
 │   ├── TaskFlow.postman_collection.json
 │   └── screenshots/              # Postman test ekran görüntüleri
 ├── logs/requests.log             # Logger çıktısı (otomatik oluşur)
@@ -99,7 +101,12 @@ software-backend-taskflow/
 | GET    | `/reports/pending`                | Bekleyen görevler |
 | GET    | `/reports/summary`                | Genel sistem özeti |
 
-Detaylı istek/yanıt örnekleri için: [docs/API.md](docs/API.md)
+## Dokümanlar
+
+- [Proje Tanıtım Dokümanı](docs/PROJE_TANITIM.md)
+- [API Dokümantasyonu](docs/API.md): her endpoint için istek/yanıt örnekleri
+- [Test Senaryoları](docs/TEST_SENARYOLARI.md): 21 test senaryosu ve sonuçları
+- [Kullanım Kılavuzu](docs/KULLANIM_KILAVUZU.md): API'nin bir uygulamaya bağlanması
 
 ## Örnek İstek
 
