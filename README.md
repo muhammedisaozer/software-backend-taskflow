@@ -44,7 +44,7 @@ Farklı bir port için: `PORT=4000 npm start`
 ## Klasör Yapısı
 
 ```
-taskflow-api/
+software-backend-taskflow/
 ├── src/
 │   ├── server.js                 # Sunucuyu başlatır
 │   ├── app.js                    # Express uygulaması, middleware ve route bağlantıları
