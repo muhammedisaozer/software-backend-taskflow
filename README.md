@@ -16,8 +16,8 @@ Tüm istekler bir **logger middleware** ile kayıt altına alınır.
 ### 1. Projeyi indirin
 
 ```bash
-git clone <REPO_URL>
-cd taskflow-api
+git clone https://github.com/muhammedisaozer/software-backend-taskflow.git
+cd software-backend-taskflow
 ```
 
 ### 2. Bağımlılıkları kurun
