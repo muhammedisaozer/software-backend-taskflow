@@ -46,7 +46,7 @@ Hatalı:
 Zorunlu alanlar: `title`, `assignee`.
 Varsayılanlar: `status = pending`, `priority = medium`.
 
-**Yanıt — 201 Created**
+**Yanıt - 201 Created**
 ```json
 {
   "success": true,
@@ -66,7 +66,7 @@ Varsayılanlar: `status = pending`, `priority = medium`.
 }
 ```
 
-**Yanıt — 400 Bad Request** (örn. `{"title":"x","priority":"urgent"}`)
+**Yanıt - 400 Bad Request** (örn. `{"title":"x","priority":"urgent"}`)
 ```json
 {
   "success": false,
@@ -83,7 +83,7 @@ Varsayılanlar: `status = pending`, `priority = medium`.
 
 `GET /tasks`
 
-**Yanıt — 200**
+**Yanıt - 200**
 ```json
 { "success": true, "count": 3, "data": [ { "id": 1, "title": "..." } ] }
 ```
@@ -107,12 +107,12 @@ Sayfalama kullanıldığında yanıt `total`, `page`, `totalPages` alanlarını 
 
 `GET /tasks/:id`
 
-**Yanıt — 200**
+**Yanıt - 200**
 ```json
 { "success": true, "data": { "id": 1, "title": "Login API geliştir", "...": "..." } }
 ```
 
-**Yanıt — 404**
+**Yanıt - 404**
 ```json
 { "success": false, "message": "99 numaralı görev bulunamadı" }
 ```
@@ -129,7 +129,7 @@ Sadece gönderilen alanlar güncellenir. `id` ve `createdAt` değiştirilemez,
 { "status": "completed" }
 ```
 
-**Yanıt — 200**
+**Yanıt - 200**
 ```json
 { "success": true, "message": "Görev güncellendi", "data": { "id": 4, "status": "completed", "...": "..." } }
 ```
@@ -138,7 +138,7 @@ Sadece gönderilen alanlar güncellenir. `id` ve `createdAt` değiştirilemez,
 
 `DELETE /tasks/:id`
 
-**Yanıt — 200**
+**Yanıt - 200**
 ```json
 { "success": true, "message": "Görev silindi", "data": { "id": 4, "...": "..." } }
 ```
@@ -148,7 +148,7 @@ Sadece gönderilen alanlar güncellenir. `id` ve `createdAt` değiştirilemez,
 ## Ek Endpoint'ler
 
 ### Arama
-`GET /tasks/search?keyword=backend` — başlık veya açıklamada arar (büyük/küçük harf duyarsız).
+`GET /tasks/search?keyword=backend` - başlık veya açıklamada arar (büyük/küçük harf duyarsız).
 `keyword` yoksa 400 döner.
 
 ### Kişiye Göre Listeleme
@@ -161,7 +161,7 @@ Sadece gönderilen alanlar güncellenir. `id` ve `createdAt` değiştirilemez,
 { "success": true, "completedCount": 1, "data": [ ] }
 ```
 
-`GET /reports/pending` — `pending` ve `in-progress` durumundaki görevler
+`GET /reports/pending` - `pending` ve `in-progress` durumundaki görevler
 ```json
 { "success": true, "pendingCount": 2, "data": [ ] }
 ```

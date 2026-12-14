@@ -1,7 +1,6 @@
-# TaskFlow API — Kullanım Kılavuzu
+# TaskFlow API - Kullanım Kılavuzu
 
-Bu kılavuz, TaskFlow API'nin bir uygulamaya (web sitesi, mobil uygulama veya başka bir servis)
-nasıl bağlanacağını adım adım anlatır.
+API'yi bir uygulamadan nasıl kullanabileceğinizi anlattım.
 
 ## 1. Başlamadan Önce
 
@@ -16,7 +15,7 @@ Content-Type: application/json
 
 ## 2. Cevap Yapısı
 
-Her cevapta `success` alanı bulunur. Uygulamanız önce bu alana bakmalıdır.
+Her cevapta `success` alanı var. İşlemin başarılı olup olmadığı buradan anlaşılır.
 
 Başarılı cevap:
 ```json
@@ -49,9 +48,9 @@ Doğrulama hatasında ayrıca `errors` listesi gelir:
 
 ## 4. Adım Adım Örnek Akış
 
-Bir görevin oluşturulup tamamlanmasına kadar olan süreç:
+Örnek akış:
 
-### Adım 1 — Görev oluştur
+### Adım 1 - Görev oluştur
 ```
 POST /tasks
 ```
@@ -66,12 +65,12 @@ POST /tasks
 ```
 Cevaptaki `data.id` değerini saklayın (örneğin `4`).
 
-### Adım 2 — Çalışana atanan görevleri gör
+### Adım 2 - Çalışana atanan görevleri gör
 ```
 GET /tasks/assignee/ayse
 ```
 
-### Adım 3 — Çalışmaya başlandığında durumu güncelle
+### Adım 3 - Çalışmaya başlandığında durumu güncelle
 ```
 PATCH /tasks/4
 ```
@@ -79,7 +78,7 @@ PATCH /tasks/4
 { "status": "in-progress" }
 ```
 
-### Adım 4 — Görev bitince tamamla
+### Adım 4 - Görev bitince tamamla
 ```
 PATCH /tasks/4
 ```
@@ -87,12 +86,12 @@ PATCH /tasks/4
 { "status": "completed" }
 ```
 
-### Adım 5 — Genel durumu raporla
+### Adım 5 - Genel durumu raporla
 ```
 GET /reports/summary
 ```
 
-### Adım 6 — Gerekirse görevi sil
+### Adım 6 - Gerekirse görevi sil
 ```
 DELETE /tasks/4
 ```

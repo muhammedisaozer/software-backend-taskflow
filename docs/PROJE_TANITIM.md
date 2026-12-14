@@ -1,23 +1,20 @@
-# TaskFlow — Proje Tanıtım Dokümanı
+# TaskFlow - Proje Tanıtım Dokümanı
 
 **Görev ve Proje Yönetim Sistemi API'si**
-Node.js ile Backend Programlama — Bitirme Projesi
+Node.js ile Backend Programlama - Bitirme Projesi
 
 ## 1. Projenin Amacı
 
-TaskFlow, bir yazılım ekibinin görevlerini, projelerini ve çalışanların sorumluluklarını
-tek bir merkezden takip edebilmesi için geliştirilmiş bir REST API'dir. Proje; Node.js,
-Express.js, routing, middleware ve CRUD işlemleri konularında edinilen bilgilerin
-uygulamalı olarak gösterilmesini amaçlar.
+TaskFlow, bir ekipteki görevleri takip etmek için yaptığım bir REST API. Eğitimde öğrendiğim
+Node.js, Express, routing, middleware ve CRUD konularını bu projede kullandım.
 
 ## 2. Senaryo
 
-Bir yazılım şirketi, ekip içindeki işlerin kime atandığını, hangi durumda olduğunu ve
-ne kadar öncelikli olduğunu takip etmek istemektedir. Örneğin proje yöneticisi
+Bir yazılım ekibinde hangi işin kimde olduğu, ne durumda olduğu ve önceliği takip ediliyor. Örneğin proje yöneticisi
 "Login API geliştir" görevini oluşturur, `musa` adlı geliştiriciye atar ve önceliğini
 `high` olarak belirler. Geliştirici çalışmaya başladığında görevin durumunu
-`in-progress`, bitirdiğinde `completed` olarak günceller. Yönetici, tamamlanan ve
-bekleyen görevleri raporlama uçlarından görebilir.
+`in-progress`, bitirdiğinde `completed` olarak günceller. Tamamlanan ve bekleyen
+görevler rapor endpointlerinden görülebilir.
 
 ## 3. Sistem Özellikleri
 
@@ -84,6 +81,6 @@ Veriler `src/data/tasks.json` dosyasında JSON formatında saklanır.
 
 ## 7. Test
 
-Tüm CRUD uçları Postman ile test edilmiştir. Postman koleksiyonu
+CRUD endpointlerinin hepsini Postman ile test ettim. Postman koleksiyonu
 `docs/TaskFlow.postman_collection.json` dosyasında, ekran görüntüleri
 `docs/screenshots/` klasöründedir.

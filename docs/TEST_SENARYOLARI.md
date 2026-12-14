@@ -1,6 +1,6 @@
-# TaskFlow API — Test Senaryoları
+# TaskFlow API - Test Senaryoları
 
-Testler Postman ile `http://localhost:3000` üzerinde yapılmıştır.
+Testleri Postman ile `http://localhost:3000` üzerinde yaptım.
 Postman koleksiyonu: `docs/TaskFlow.postman_collection.json`
 Ekran görüntüleri: `docs/screenshots/`
 
@@ -11,22 +11,22 @@ Başlangıç verisi: `src/data/tasks.json` içindeki 3 örnek görev.
 | No | Senaryo | İstek | Gönderilen Veri | Beklenen Sonuç | Gerçekleşen | Kanıt |
 |----|---------|-------|-----------------|----------------|-------------|-------|
 | T1 | Yeni görev ekleme | `POST /tasks` | `{"title":"Backend testlerini yaz","assignee":"musa","priority":"high", ...}` | 201 Created, yeni görev id ile döner, status `pending` | ✅ Başarılı | 01-gorev-ekleme.png |
-| T2 | Tüm görevleri listeleme | `GET /tasks` | — | 200 OK, `count` ve görev listesi döner | ✅ Başarılı | 02-gorev-listeleme.png |
-| T3 | Görev detayı | `GET /tasks/:id` | — | 200 OK, ilgili görev döner | ✅ Başarılı | 03-gorev-detay.png |
+| T2 | Tüm görevleri listeleme | `GET /tasks` | - | 200 OK, `count` ve görev listesi döner | ✅ Başarılı | 02-gorev-listeleme.png |
+| T3 | Görev detayı | `GET /tasks/:id` | - | 200 OK, ilgili görev döner | ✅ Başarılı | 03-gorev-detay.png |
 | T4 | Görev güncelleme (PUT) | `PUT /tasks/:id` | `{"status":"in-progress","priority":"medium"}` | 200 OK, alanlar değişir, `updatedAt` yenilenir | ✅ Başarılı | 04-gorev-guncelleme.png |
 | T5 | Görev güncelleme (PATCH) | `PATCH /tasks/:id` | `{"status":"completed"}` | 200 OK, sadece status değişir | ✅ Başarılı | 04b-gorev-guncelleme-patch.png |
-| T6 | Görev silme | `DELETE /tasks/:id` | — | 200 OK, "Görev silindi" ve silinen görev döner | ✅ Başarılı | 05-gorev-silme.png |
-| T7 | Silinen görevi getirme | `GET /tasks/:id` | — | 404 Not Found, "görev bulunamadı" mesajı | ✅ Başarılı | 06-silinen-gorev-404.png |
+| T6 | Görev silme | `DELETE /tasks/:id` | - | 200 OK, "Görev silindi" ve silinen görev döner | ✅ Başarılı | 05-gorev-silme.png |
+| T7 | Silinen görevi getirme | `GET /tasks/:id` | - | 404 Not Found, "görev bulunamadı" mesajı | ✅ Başarılı | 06-silinen-gorev-404.png |
 
 ## 2. Hata Durumları
 
 | No | Senaryo | İstek | Gönderilen Veri | Beklenen Sonuç | Gerçekleşen |
 |----|---------|-------|-----------------|----------------|-------------|
-| T8 | Olmayan görev | `GET /tasks/99` | — | 404, "99 numaralı görev bulunamadı" | ✅ Başarılı |
+| T8 | Olmayan görev | `GET /tasks/99` | - | 404, "99 numaralı görev bulunamadı" | ✅ Başarılı |
 | T9 | Eksik / hatalı veri | `POST /tasks` | `{"title":"x","priority":"urgent"}` | 400, `errors` listesinde title, priority ve assignee hataları | ✅ Başarılı |
 | T10 | Bozuk JSON | `POST /tasks` | `{bad` | 400, "Geçersiz JSON formatı" | ✅ Başarılı |
 | T11 | Boş güncelleme | `PUT /tasks/1` | (gövde yok) | 400, "İstek gövdesi JSON nesnesi olmalıdır" | ✅ Başarılı |
-| T12 | Olmayan endpoint | `GET /foo` | — | 404, "Endpoint bulunamadı" | ✅ Başarılı |
+| T12 | Olmayan endpoint | `GET /foo` | - | 404, "Endpoint bulunamadı" | ✅ Başarılı |
 
 ## 3. Filtreleme, Arama, Sayfalama
 
@@ -61,4 +61,4 @@ Başlangıç verisi: `src/data/tasks.json` içindeki 3 örnek görev.
 
 ## Sonuç
 
-21 senaryonun tamamı beklenen sonucu vermiştir.
+21 senaryonun hepsi başarılı.
